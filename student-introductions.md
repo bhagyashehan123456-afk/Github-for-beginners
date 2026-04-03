@@ -18,7 +18,7 @@ Welcome to our GitHub learning community! Please add your introduction below fol
 
 ### shehan
 - **GitHub Username:** @bhagyashehan123456-afk
-- **Location:** kurunegala
+- **Location:** Dodamgaslanda
 - **Background:** UG
 - **Learning Goals:** Github
 - **Fun Fact:** bla blaa blah
